@@ -17742,6 +17742,12 @@
     },
     "done": true
   },
+  "extendedae:recipes/misc/ex_pattern_provider_upgrade": {
+    "criteria": {
+      "has_item": "2026-01-23 19:09:41 +0000"
+    },
+    "done": true
+  },
   "advanced_ae:recipes/misc/eaeadvpatpro": {
     "criteria": {
       "hasItem": "2026-01-23 19:10:29 +0000"
@@ -17760,12 +17766,6 @@
     },
     "done": true
   },
-  "extendedae:recipes/misc/ex_pattern_provider_upgrade": {
-    "criteria": {
-      "has_item": "2026-01-23 19:09:41 +0000"
-    },
-    "done": true
-  },
   "advanced_ae:recipes/misc/smalladvpatpro2": {
     "criteria": {
       "hasItem": "2026-01-23 19:10:29 +0000"
@@ -17781,6 +17781,18 @@
   "advanced_ae:recipes/misc/smalladvpatpropart": {
     "criteria": {
       "hasItem": "2026-01-23 19:10:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_smelting_deepslate_diamond_ore": {
+    "criteria": {
+      "has_deepslate_diamond_ore": "2026-01-24 13:28:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_blasting_deepslate_diamond_ore": {
+    "criteria": {
+      "has_deepslate_diamond_ore": "2026-01-24 13:28:37 +0000"
     },
     "done": true
   },

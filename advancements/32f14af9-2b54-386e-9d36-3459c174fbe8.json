@@ -34,6 +34,7 @@
       "minecraft:lush_caves": "2026-01-17 12:46:42 +0000",
       "minecraft:deep_cold_ocean": "2025-11-25 17:43:38 +0000",
       "minecraft:frozen_ocean": "2026-01-17 06:17:48 +0000",
+      "minecraft:eroded_badlands": "2026-01-24 10:11:12 +0000",
       "minecraft:desert": "2025-12-14 13:33:22 +0000",
       "minecraft:frozen_river": "2026-01-17 06:17:54 +0000",
       "minecraft:windswept_forest": "2025-11-15 19:23:29 +0000",
@@ -19926,9 +19927,27 @@
     },
     "done": true
   },
-  "create:recipes/combat/crafting/appliances/netherite_diving_helmet_from_netherite": {
+  "extendedae:recipes/misc/machine_frame": {
     "criteria": {
-      "has_item": "2026-01-23 19:07:46 +0000"
+      "has_item": "2026-01-23 18:50:55 +0000"
+    },
+    "done": true
+  },
+  "extendedae:recipes/misc/assembler_matrix_glass": {
+    "criteria": {
+      "has_item": "2026-01-23 18:50:55 +0000"
+    },
+    "done": true
+  },
+  "extendedae:recipes/misc/machine_frame_mirror": {
+    "criteria": {
+      "has_item": "2026-01-23 18:50:55 +0000"
+    },
+    "done": true
+  },
+  "extendedae:recipes/misc/assembler_matrix_wall": {
+    "criteria": {
+      "has_item": "2026-01-23 18:50:55 +0000"
     },
     "done": true
   },
@@ -19938,9 +19957,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/stripped_cherry_wood": {
+  "extendedae:recipes/misc/crystal_assembler": {
     "criteria": {
-      "has_log": "2026-01-23 20:15:55 +0000"
+      "has_item": "2026-01-23 18:53:33 +0000"
     },
     "done": true
   },
@@ -19956,15 +19975,9 @@
     },
     "done": true
   },
-  "extendedae:recipes/misc/machine_frame": {
+  "create:recipes/combat/crafting/appliances/netherite_diving_helmet_from_netherite": {
     "criteria": {
-      "has_item": "2026-01-23 18:50:55 +0000"
-    },
-    "done": true
-  },
-  "extendedae:recipes/misc/assembler_matrix_glass": {
-    "criteria": {
-      "has_item": "2026-01-23 18:50:55 +0000"
+      "has_item": "2026-01-23 19:07:46 +0000"
     },
     "done": true
   },
@@ -19974,33 +19987,189 @@
     },
     "done": true
   },
+  "create:recipes/combat/crafting/appliances/netherite_diving_boots_from_netherite": {
+    "criteria": {
+      "has_item": "2026-01-23 19:07:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stripped_cherry_wood": {
+    "criteria": {
+      "has_log": "2026-01-23 20:15:55 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/cherry_hanging_sign": {
     "criteria": {
       "has_stripped_logs": "2026-01-23 20:15:55 +0000"
     },
     "done": true
   },
-  "extendedae:recipes/misc/machine_frame_mirror": {
+  "minecraft:recipes/misc/diamond_from_smelting_deepslate_diamond_ore": {
     "criteria": {
-      "has_item": "2026-01-23 18:50:55 +0000"
+      "has_deepslate_diamond_ore": "2026-01-24 10:01:41 +0000"
     },
     "done": true
   },
-  "extendedae:recipes/misc/crystal_assembler": {
+  "minecraft:recipes/misc/diamond_from_blasting_deepslate_diamond_ore": {
     "criteria": {
-      "has_item": "2026-01-23 18:53:33 +0000"
+      "has_deepslate_diamond_ore": "2026-01-24 10:01:41 +0000"
     },
     "done": true
   },
-  "extendedae:recipes/misc/assembler_matrix_wall": {
+  "iceandfire:recipes/combat/deathworm_red_chestplate": {
     "criteria": {
-      "has_item": "2026-01-23 18:50:55 +0000"
+      "has_item": "2026-01-24 10:10:55 +0000"
     },
     "done": true
   },
-  "create:recipes/combat/crafting/appliances/netherite_diving_boots_from_netherite": {
+  "iceandfire:recipes/combat/deathworm_red_boots": {
     "criteria": {
-      "has_item": "2026-01-23 19:07:46 +0000"
+      "has_item": "2026-01-24 10:10:55 +0000"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/deathworm_red_leggings": {
+    "criteria": {
+      "has_item": "2026-01-24 10:10:55 +0000"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/deathworm_red_helmet": {
+    "criteria": {
+      "has_item": "2026-01-24 10:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_glazed_terracotta": {
+    "criteria": {
+      "has_yellow_terracotta": "2026-01-24 10:11:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone": {
+    "criteria": {
+      "has_sandstone_slab": "2026-01-24 10:12:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_cut_sandstone_stonecutting": {
+    "criteria": {
+      "has_cut_sandstone": "2026-01-24 10:12:12 +0000"
+    },
+    "done": true
+  },
+  "betterdeserttemples:temple_entry": {
+    "criteria": {
+      "in_better_desert_temple": "2026-01-24 10:12:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab": {
+    "criteria": {
+      "has_cut_sandstone": "2026-01-24 10:12:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_slab_from_smooth_sandstone_stonecutting": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-01-24 10:12:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_slab": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-01-24 10:12:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blue_glazed_terracotta": {
+    "criteria": {
+      "has_blue_terracotta": "2026-01-24 10:12:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_stairs_from_smooth_sandstone_stonecutting": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-01-24 10:12:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_stairs": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-01-24 10:12:42 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/soap/piston": {
+    "criteria": {
+      "has_item_minecraft_sticky_piston_1": "2026-01-24 10:12:55 +0000"
+    },
+    "done": true
+  },
+  "friendsandfoes:adventure/it_bites": {
+    "criteria": {
+      "killed_mauler": "2026-01-24 10:14:43 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/white_glazed_terracotta": {
+    "criteria": {
+      "has_white_terracotta": "2026-01-24 10:23:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_glazed_terracotta": {
+    "criteria": {
+      "has_orange_terracotta": "2026-01-24 10:23:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_glazed_terracotta": {
+    "criteria": {
+      "has_red_terracotta": "2026-01-24 10:23:23 +0000"
+    },
+    "done": true
+  },
+  "irons_spellbooks:irons_spellbooks/spell_book_evoker": {
+    "criteria": {
+      "requirement": "2026-01-24 10:28:23 +0000"
+    },
+    "done": true
+  },
+  "ae2:recipes/misc/network/blocks/io_port": {
+    "criteria": {
+      "has_drive": "2026-01-24 11:23:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_gray_bed": {
+    "criteria": {
+      "has_light_gray_wool": "2026-01-24 12:21:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_gray_carpet": {
+    "criteria": {
+      "has_light_gray_wool": "2026-01-24 12:21:22 +0000"
+    },
+    "done": true
+  },
+  "comforts:recipes/decorations/hammock_light_gray": {
+    "criteria": {
+      "has_light_gray_wool": "2026-01-24 12:21:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_gray_banner": {
+    "criteria": {
+      "has_light_gray_wool": "2026-01-24 12:21:22 +0000"
+    },
+    "done": true
+  },
+  "comforts:recipes/decorations/sleeping_bag_light_gray": {
+    "criteria": {
+      "has_light_gray_wool": "2026-01-24 12:21:22 +0000"
     },
     "done": true
   },
